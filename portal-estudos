@@ -1,0 +1,172 @@
+
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Portal Interno de Estudos | Energia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f8;
+      color: #333;
+    }
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+    .sidebar {
+      width: 260px;
+      background: #0f5132;
+      color: #fff;
+      padding: 20px;
+    }
+    .sidebar h2 {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .sidebar a {
+      display: block;
+      color: #d1fae5;
+      text-decoration: none;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    .sidebar a:hover {
+      color: #ffffff;
+      font-weight: bold;
+    }
+    .content {
+      flex: 1;
+      padding: 30px;
+    }
+    .module {
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .module h2 {
+      margin-top: 0;
+      color: #0f5132;
+    }
+    .module ul {
+      padding-left: 18px;
+    }
+    .tag {
+      display: inline-block;
+      background: #e9f7ef;
+      color: #0f5132;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- MENU LATERAL -->
+  <div class="sidebar">
+    <h2>📘 Portal Interno</h2>
+    <a href="#fundamentos">Fundamentos</a>
+    <a href="#mutirao">Mutirão de Campo</a>
+    <a href="#videos-cliente">Vídeos para Cliente</a>
+    <a href="#videos-licenciado">Vídeos para Licenciado</a>
+    <a href="#whatsapp">WhatsApp & Automação</a>
+    <a href="#conteudo">Conteúdo & Autoridade</a>
+    <a href="#escala">Operação & Escala</a>
+  </div>
+
+  <!-- CONTEÚDO -->
+  <div class="content">
+
+    <div class="module" id="fundamentos">
+      <span class="tag">Módulo 1</span>
+      <h2>Fundamentos do Projeto</h2>
+      <ul>
+        <li>Origem do mutirão de desconto</li>
+        <li>Problema do mercado (desconfiança / golpe)</li>
+        <li>Lei 14.300 explicada de forma simples</li>
+        <li>Por que isso não é venda</li>
+        <li>Erro comuns e aprendizados</li>
+      </ul>
+    </div>
+
+    <div class="module" id="mutirao">
+      <span class="tag">Módulo 2</span>
+      <h2>Mutirão Físico (Campo)</h2>
+      <ul>
+        <li>Estrutura da tenda</li>
+        <li>Texto do carro de som</li>
+        <li>Abordagem correta na barraca</li>
+        <li>Objeções mais comuns</li>
+        <li>Parcerias locais (lideranças)</li>
+        <li>Checklist diário de campo</li>
+      </ul>
+    </div>
+
+    <div class="module" id="videos-cliente">
+      <span class="tag">Módulo 3</span>
+      <h2>Vídeos para Cliente Final</h2>
+      <ul>
+        <li>Objetivo do vídeo</li>
+        <li>Gatilhos mentais</li>
+        <li>Script 1 – Dor da conta de energia</li>
+        <li>Script 2 – Por que a conta aumenta</li>
+        <li>Script 3 – Lei 14.300</li>
+        <li>Script 4 – Sem custo / sem instalação</li>
+        <li>Script 5 – Convite educativo</li>
+      </ul>
+    </div>
+
+    <div class="module" id="videos-licenciado">
+      <span class="tag">Módulo 4</span>
+      <h2>Vídeos para Licenciados</h2>
+      <ul>
+        <li>Perfil ideal do licenciado</li>
+        <li>Proposta realista</li>
+        <li>Script A – Apresentação</li>
+        <li>Script B – Escala</li>
+        <li>Script C – Autoridade</li>
+        <li>Script D – Campo + digital</li>
+        <li>Script E – Convite estratégico</li>
+      </ul>
+    </div>
+
+    <div class="module" id="whatsapp">
+      <span class="tag">Módulo 5</span>
+      <h2>WhatsApp & Automação</h2>
+      <ul>
+        <li>Mensagem inicial curta</li>
+        <li>Mensagem + vídeo</li>
+        <li>Follow-up correto</li>
+        <li>Respostas qualificadas</li>
+        <li>Segmentação de contatos</li>
+      </ul>
+    </div>
+
+    <div class="module" id="conteudo">
+      <span class="tag">Módulo 6</span>
+      <h2>Conteúdo & Autoridade</h2>
+      <ul>
+        <li>Uso do portal educativo</li>
+        <li>Conteúdos educativos</li>
+        <li>QR Code no mutirão</li>
+        <li>Depoimentos reais</li>
+        <li>Fotos e bastidores</li>
+      </ul>
+    </div>
+
+    <div class="module" id="escala">
+      <span class="tag">Módulo 7</span>
+      <h2>Operação & Escala</h2>
+      <ul>
+        <li>Quando reduzir mutirão</li>
+        <li>Quando focar em gestão</li>
+        <li>Formação de equipe</li>
+        <li>Indicadores de validação</li>
+        <li>Decisão de es
